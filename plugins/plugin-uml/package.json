@@ -1,6 +1,6 @@
 {
   "name": "@diagrist/plugin-uml",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "UML diagrams for Diagrist: sequence, use case, activity, class and state machine diagrams.",
   "keywords": [
     "diagrist",

@@ -116,6 +116,9 @@ login.dgr:3:23  L105  error: `participant` has no attribute `stereotyp`. Allowed
 
 ## The command line
 
+Install it from npm, with Node 22.11 or later: `npx diagrist --version` runs it once, `npm install --save-dev
+diagrist` pins it in a project.
+
 The command line is called `dgr` (also `diagrist`) and has five commands. `fmt` formats files in place, `check`
 reports every finding, `build` writes the SVG and with `--png` the PNG, `grammar` shows what a kind allows, and
 `help` explains the rest. Every command takes `--json` for one JSON document on stdout and `--locale de` for

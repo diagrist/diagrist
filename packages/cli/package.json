@@ -1,6 +1,6 @@
 {
   "name": "diagrist",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "The Diagrist command line: format, check and build .dgr files, and look up the grammar of a kind.",
   "keywords": [
     "diagrist",
