@@ -1,6 +1,6 @@
 {
   "name": "@diagrist/code",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Highlighted source code for Diagrist kinds: lines of text runs with roles, a style table for them, and excerpts by symbol, region or lines.",
   "keywords": [
     "diagrist",

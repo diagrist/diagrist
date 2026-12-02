@@ -1,6 +1,6 @@
 {
   "name": "@diagrist/layout-matrix",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Table layout for Diagrist kinds: heads across the top, heads down the side, bands between them, and cells of equal width.",
   "keywords": [
     "diagrist",

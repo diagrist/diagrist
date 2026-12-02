@@ -1,6 +1,6 @@
 {
   "name": "@diagrist/export-png",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "PNG export for Diagrist: renders the kernel's SVG with resvg (WebAssembly) and the bundled fonts, without a browser.",
   "keywords": [
     "diagrist",

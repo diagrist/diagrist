@@ -1,6 +1,6 @@
 {
   "name": "@diagrist/core",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "The Diagrist kernel: plugin registry, compile, scene, text metrics and SVG.",
   "keywords": [
     "diagrist",

@@ -1,5 +1,19 @@
 # diagrist
 
+## 0.1.1
+
+### Patch Changes
+
+- 2274684: Published from GitHub Actions through npm's trusted publishing, so every package carries a provenance statement
+  that ties it to the commit and the workflow that built it.
+- @diagrist/core@0.1.1
+  - @diagrist/lang@0.1.1
+  - @diagrist/export-png@0.1.1
+  - @diagrist/plugin-architecture@0.1.1
+  - @diagrist/plugin-code@0.1.1
+  - @diagrist/plugin-concept@0.1.1
+  - @diagrist/plugin-uml@0.1.1
+
 ## 0.1.0
 
 ### Minor Changes
