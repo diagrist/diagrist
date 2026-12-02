@@ -1,5 +1,14 @@
 # @diagrist/plugin-architecture
 
+## 0.1.1
+
+### Patch Changes
+
+- @diagrist/core@0.1.1
+  - @diagrist/lang@0.1.1
+  - @diagrist/layout-grid@0.1.1
+  - @diagrist/parts@0.1.1
+
 ## 0.1.0
 
 ### Minor Changes

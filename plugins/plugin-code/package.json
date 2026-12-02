@@ -1,6 +1,6 @@
 {
   "name": "@diagrist/plugin-code",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Code diagrams for Diagrist: excerpts of real source files as highlighted cards, with marked lines, notes and arrows from a call to what it calls.",
   "keywords": [
     "diagrist",

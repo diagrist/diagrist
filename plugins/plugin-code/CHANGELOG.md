@@ -1,5 +1,14 @@
 # @diagrist/plugin-code
 
+## 0.1.1
+
+### Patch Changes
+
+- @diagrist/code@0.1.1
+  - @diagrist/core@0.1.1
+  - @diagrist/lang@0.1.1
+  - @diagrist/parts@0.1.1
+
 ## 0.1.0
 
 ### Minor Changes

@@ -1,6 +1,6 @@
 {
   "name": "@diagrist/parts",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Pieces several Diagrist plugins draw alike: title header, decision bar, legends, margin notes, picture words.",
   "keywords": [
     "diagrist",

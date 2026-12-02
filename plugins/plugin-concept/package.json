@@ -1,6 +1,6 @@
 {
   "name": "@diagrist/plugin-concept",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Pictures of a business concept for Diagrist: the kind matrix, two declared sets and a scale whose rules are checked, such as RACI, CRUD and coverage.",
   "keywords": [
     "diagrist",
