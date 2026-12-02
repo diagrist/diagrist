@@ -13,9 +13,17 @@ component diagrams, as SVG and, without a browser, as PNG.
 You need Node 22.11 or later.
 
 ```sh
+npx diagrist --version
+```
+
+To pin the version in a project, install it there; then `dgr` works as the short name:
+
+```sh
 npm install --save-dev diagrist
 npx dgr --version
 ```
+
+Without a local install, call it `npx diagrist`: the npm package named `dgr` is someone else's.
 
 ## Three commands
 

@@ -1,6 +1,6 @@
 {
   "name": "@diagrist/layout-grid",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Grid layout for Diagrist kinds: places measured nodes and frames, routes edges, places edge labels.",
   "keywords": [
     "diagrist",

@@ -1,6 +1,6 @@
 {
   "name": "@diagrist/lang",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "The Diagrist language: scanner, statement tree and diagnostics.",
   "keywords": [
     "diagrist",

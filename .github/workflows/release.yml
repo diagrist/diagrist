@@ -1,0 +1,40 @@
+name: release
+on:
+  push:
+    branches: [main]
+
+concurrency: release
+
+permissions:
+  contents: write
+  pull-requests: write
+  # Trusted publishing: npm exchanges this token for a short-lived publish token and signs provenance with it.
+  id-token: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: pnpm
+          registry-url: https://registry.npmjs.org
+      - name: npm that speaks trusted publishing
+        run: npm install --global npm@11
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - name: Check the built packages and run the built CLI
+        run: node test/package/check.ts
+      # With pending changesets this opens or updates the pull request "chore: version packages". When that pull
+      # request is merged, there are none left, and the action publishes what npm does not have yet.
+      - uses: changesets/action@v2
+        with:
+          version: pnpm changeset version
+          publish: .github/scripts/publish.sh
+          title: "chore: version packages"
+          commit: "chore: version packages"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

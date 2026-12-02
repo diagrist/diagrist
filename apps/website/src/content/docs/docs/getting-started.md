@@ -1,18 +1,24 @@
 ---
 title: Getting started
-description: Build Diagrist from source, write a first .dgr file, check it, build the picture and keep it checked in CI.
+description: Install Diagrist, write a first .dgr file, check it, build the picture and keep it checked in CI.
 ---
 
-Diagrist is not on npm yet, so for now it is built from source. You need Node 22.11 or later and pnpm 11; Corepack
-picks the pnpm version from `package.json`.
+You need Node 22.11 or later. Run the command line once without installing it:
 
 ```sh
-git clone https://github.com/diagrist/diagrist.git
-cd diagrist
-pnpm install
-pnpm build
-alias dgr="node $PWD/packages/cli/dist/main.js"
+npx diagrist --version
 ```
+
+In a project, install it as a dev dependency, so everyone builds the pictures with the same version; then `dgr`
+works as the short name:
+
+```sh
+npm install --save-dev diagrist
+npx dgr --version
+```
+
+Without a local install, call it `npx diagrist`: the npm package named `dgr` belongs to someone else. The examples
+below write `dgr`.
 
 To try the language without installing anything, use the [live editor](https://live.diagrist.com/): it compiles
 in the browser and shows the picture as you type.
